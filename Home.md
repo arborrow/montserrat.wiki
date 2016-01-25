@@ -2,7 +2,7 @@
 
 Welcome to the Montserrat Retreat House database documentation wiki! The database is currently being developed and features are being created. Some of the existing functionality includes the ability to manage:
 
-1 Persons 
+1. Persons 
 * Reatreatants
 * Staff
 * Board Members
@@ -14,10 +14,14 @@ Welcome to the Montserrat Retreat House database documentation wiki! The databas
 * Bishops
 * Donors
 * Volunteers
-2 Retreats
+
+2. Retreats
 * Retreat Registrations
 * Room States (ie. available, reserved, occupied, needs cleaning, needs maintenance, etc.)
-3 Rooms
+
+3. Rooms
 * Room Reservations
-4 Dioceses
-5 Parishes
+
+4. Dioceses
+
+5. Parishes
