@@ -1,27 +1,29 @@
 #Montserrat Retreat House Database
 
-Welcome to the Montserrat Retreat House database documentation wiki! The database is currently being developed and features are being created. Some of the existing functionality includes the ability to manage:
+Welcome to the Montserrat Retreat House database documentation wiki! [Montserrat Retreat House](http://montserratretreat.org/) is located in Lake Dallas, Texas. The Mission of Montserrat Retreat House is to bring the transforming Good News of Jesus Christ to individuals and society.
 
-1. Persons 
-  * Reatreatants
-  * Staff
-  * Board Members
-  * Retreat Directors
-  * Retreat Innkeepers
-  * Retreat Assistants
-  * Retreat Captains
-  * Parish Pastors
-  * Bishops
-  * Donors
-  * Volunteers
+The database is currently being developed and features are being created. Some of the existing functionality includes the ability to manage:
 
-2. Retreats
-  * Retreat Registrations
-  * Room States (ie. available, reserved, occupied, needs cleaning, needs maintenance, etc.)
+* Persons
+* * Reatreatants
+* * Staff
+* * Board Members
+* * Retreat Directors
+* * Retreat Innkeepers
+* * Retreat Assistants
+* * Retreat Captains
+* * Parish Pastors
+* * Bishops
+* * Donors
+* * Volunteers
 
-3. Rooms
-  * Room Reservations
+* Retreats
+* * Retreat Registrations
+* * Room States (ie. available, reserved, occupied, needs cleaning, needs maintenance, etc.)
 
-4. Dioceses
+* Rooms
+* * Room Reservations
 
-5. Parishes
+* Dioceses
+
+* Parishes
